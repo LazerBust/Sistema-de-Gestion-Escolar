@@ -1,0 +1,172 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px 16px;
+    background: #f4f5f7;
+    color: #1f2430;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.tarjeta {
+    background: #ffffff;
+    border: 1px solid #dde0e6;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+.angosta {
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 22px;
+    margin: 0 0 16px;
+}
+
+h2 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.campos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    color: #5a6172;
+    margin: 0 0 4px;
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    height: 38px;
+    padding: 0 10px;
+    border: 1px solid #c8ccd4;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 12px;
+    background: #ffffff;
+}
+
+.campos input[type="text"],
+.campos select {
+    margin-bottom: 0;
+}
+
+button,
+.cancelar {
+    height: 36px;
+    padding: 0 14px;
+    border-radius: 8px;
+    border: 1px solid #c8ccd4;
+    background: #ffffff;
+    color: #1f2430;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.registrar {
+    background: #2f5fd0;
+    border-color: #2f5fd0;
+    color: #ffffff;
+}
+
+.cancelar {
+    display: inline-block;
+    line-height: 34px;
+    text-decoration: none;
+}
+
+.encabezado-tabla {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th {
+    text-align: left;
+    font-size: 12px;
+    font-weight: 400;
+    color: #5a6172;
+    padding: 6px 8px;
+    border-bottom: 1px solid #dde0e6;
+}
+
+td {
+    padding: 8px;
+    border-bottom: 1px solid #eceef2;
+    vertical-align: middle;
+}
+
+td form {
+    display: inline;
+}
+
+td select {
+    width: auto;
+    height: 30px;
+    margin: 0;
+    font-size: 13px;
+}
+
+td button {
+    height: 30px;
+    padding: 0 10px;
+    font-size: 13px;
+}
+
+td a {
+    margin-right: 8px;
+    color: #2f5fd0;
+}
+
+.vacio {
+    text-align: center;
+    color: #5a6172;
+    padding: 20px;
+}
+
+.prioridad {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.prioridad-alta {
+    background: #fdecec;
+    color: #a32d2d;
+}
+
+.prioridad-media {
+    background: #fdf3dc;
+    color: #8a5a00;
+}
+
+.prioridad-baja {
+    background: #e6f4ea;
+    color: #256c3b;
+}

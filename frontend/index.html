@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de gestión escolar</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <main>
+        <section class="tarjeta">
+            <h1>Sistema de gestión escolar</h1>
+
+            <form action="http://localhost:3000/actividad" method="post">
+                <div class="campos">
+                    <div>
+                        <label for="nombre">Nombre de la actividad *</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tarea de álgebra">
+                    </div>
+
+                    <div>
+                        <label for="materia">Materia *</label>
+                        <input type="text" id="materia" name="materia" placeholder="Matemáticas">
+                    </div>
+
+                    <div>
+                        <label for="prioridad">Prioridad *</label>
+                        <select name="prioridad" id="prioridad">
+                            <option value="" disabled selected>Selecciona una prioridad</option>
+                            <option value="Alta">Alta</option>
+                            <option value="Media">Media</option>
+                            <option value="Baja">Baja</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="registrar">Registrar</button>
+                <button type="reset" class="limpiar">Limpiar</button>
+            </form>
+        </section>
+
+        <section class="tarjeta">
+            <div class="encabezado-tabla">
+                <h2>Mis actividades</h2>
+                <form action="http://localhost:3000/actividad/consultar" method="post">
+                    <button type="submit" class="limpiar">Consultar actividades</button>
+                </form>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Actividad</th>
+                        <th>Materia</th>
+                        <th>Prioridad</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-actividades"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>

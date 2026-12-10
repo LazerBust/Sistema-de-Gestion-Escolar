@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar actividad</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <main>
+        <section class="tarjeta angosta">
+            <h1>Editar actividad</h1>
+
+            <form action="http://localhost:3000/actividad/modificar" method="post">
+                <input type="hidden" id="id" name="id">
+
+                <label for="nombre">Nombre de la actividad *</label>
+                <input type="text" id="nombre" name="nombre">
+
+                <label for="materia">Materia *</label>
+                <input type="text" id="materia" name="materia">
+
+                <label for="prioridad">Prioridad *</label>
+                <select name="prioridad" id="prioridad">
+                    <option value="Alta">Alta</option>
+                    <option value="Media">Media</option>
+                    <option value="Baja">Baja</option>
+                </select>
+
+                <button type="submit" class="registrar">Guardar cambios</button>
+                <a href="index.html" class="cancelar">Cancelar</a>
+            </form>
+        </section>
+    </main>
+
+    <script src="JS/editar.js"></script>
+</body>
+</html>
